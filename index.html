@@ -44,7 +44,7 @@
 .hero-details p{margin:13px 0 0;line-height:1.5}.hero-details .availability{margin:8px 0 0;line-height:1.45}
 .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:8px;margin-top:18px;max-width:540px}
 .hero-actions .button{margin:0;display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:9px 8px;font-size:14px;line-height:1.25;border-radius:5px;border:1px solid #82919c80;min-width:0}
-.hero-actions .app-action{flex-direction:column;gap:2px;border-color:var(--gold);background:var(--gold);color:var(--navy);font-weight:750}
+.hero-actions .app-action,.ebook-actions .app-action{flex-direction:column;border-color:var(--gold);background:var(--gold);color:var(--navy);font-weight:750}
 .app-action .app-action-title{display:block;font-size:clamp(12px,3.55vw,16px);font-weight:750;line-height:1.2}
 .app-action .app-action-name{font-size:clamp(10px,2.6vw,12px);font-weight:650;letter-spacing:.04em;line-height:1.2}
 .hero .hero-cv-note{font-size:12px;line-height:1.4;margin:10px 0 0;color:#bfcdd8}
@@ -100,11 +100,12 @@
 .ebook-details .ebook-kicker{color:#8c7244;font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
 .ebook-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .ebook-facts span{border:1px solid #ded5c4;padding:5px 10px;border-radius:3px;font-size:13px;color:#334a58}
-.ebook-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
-.ebook-actions .button{margin:0}
+.ebook-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:8px;margin-top:13px}
+.ebook-actions .button{display:flex;align-items:center;justify-content:center;min-height:45px;margin:0;padding:5px 9px;border:1px solid var(--gold);border-radius:5px;text-align:center;line-height:1.25}
 .ebook-actions .button.secondary{background:transparent;color:var(--navy);border-color:#bda16c}
 .ebook-note{font-size:12px;color:var(--muted)!important}
-@media(max-width:750px){.ebook-wrap{grid-template-columns:1fr;padding:22px;gap:23px}.ebook-cover{max-width:280px;margin:auto}.ebook-actions .button{width:100%;text-align:center}}
+@media(max-width:1050px){.ebook-actions{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:750px){.ebook-wrap{grid-template-columns:1fr;padding:22px;gap:23px}.ebook-cover{max-width:280px;margin:auto}}
 /* Personal projects */
 .innovation-brand{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:26px;padding:18px clamp(16px,4vw,32px);background:var(--navy);color:#f3e5c9;border-left:4px solid var(--gold)}
 .innovation-brand img{width:128px;height:auto}
@@ -204,7 +205,7 @@ main h2,main h3,footer h2{text-wrap:balance;hyphens:none}
 
 .hero{padding-block:22px 24px}
 .hero-actions{gap:6px;margin-top:14px}
-.hero-actions .app-action{gap:1px}
+.hero-actions .app-action,.ebook-actions .app-action{gap:1px}
 .hero .hero-cv-note{margin-top:6px}
 .stats-map{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:contain;padding:8px 14px;opacity:.18;pointer-events:none}
 .stats .global-caption{grid-column:1/-1;margin:1px 0 0;text-align:center;color:#e4c999;font:650 .64rem/1.3 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase}
@@ -241,7 +242,7 @@ main h2,main h3,footer h2{text-wrap:balance;hyphens:none}
       <div class="ebook-facts"><span><span data-de="Kostenlos" data-en="Free download">Free download</span></span><span>36 pages</span><span>English</span><span>Illustrated edition 3.7</span></div>
       <p><span data-en="Discover ALPINE EYE SECURITY — the digital evolution of my SMART SECURITY eBook." data-de="Entdecken Sie ALPINE EYE SECURITY – die digitale Weiterentwicklung meines SMART SECURITY E-Books.">Discover ALPINE EYE SECURITY — the digital evolution of my SMART SECURITY eBook.</span></p>
       <div class="ebook-actions">
-        <a class="button" href="https://security.alpineeye.app/" target="_blank" rel="noopener">ALPINE EYE SECURITY</a>
+        <a class="button app-action" href="https://security.alpineeye.app/" target="_blank" rel="noopener"><strong class="app-action-title" data-de="Kostenlose Web-App" data-en="Free Web App">Free Web App</strong><span class="app-action-name">ALPINE EYE SECURITY</span></a>
         <a class="button" href="SMART_SECURITY_Free_eBook_Edition_3_7.pdf" download><span data-de="E-Book als PDF herunterladen ↓" data-en="Download free eBook (PDF) ↓">Download free eBook (PDF) ↓</span></a>
         <a class="button secondary" href="SMART_SECURITY_Free_eBook_Edition_3_7.pdf" target="_blank" rel="noopener"><span data-de="E-Book ansehen ↗" data-en="Read eBook online ↗">Read eBook online ↗</span></a>
       </div>
